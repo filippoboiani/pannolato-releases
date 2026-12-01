@@ -1,6 +1,7 @@
 # Pannolato 0.1.0-alpha.33
 
 Pannolato is an indoor cycling app. It controls your smart trainer and shows a 3D ride.
+Ride more than 270 km of road in Bologna and Emilia-Romagna: 45 routes from 4.9 km to 83.6 km, 20 areas, 11 rivers and 2 lakes. The library has 111 workouts.
 Website: https://filippoboiani.github.io/pannolato-releases/
 
 This is an early test build. Expect bugs.
