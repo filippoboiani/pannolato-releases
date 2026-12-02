@@ -1,4 +1,4 @@
-# Pannolato 0.1.0-alpha.33
+# Pannolato 0.1.0-alpha.34
 
 Pannolato is an indoor cycling app. It controls your smart trainer and shows a 3D ride.
 Ride more than 270 km of road in Bologna and Emilia-Romagna: 45 routes from 4.9 km to 83.6 km, 20 areas, 11 rivers and 2 lakes. The library has 111 workouts.
@@ -9,9 +9,9 @@ This is an early test build. Expect bugs.
 ## Install
 
 1. Download the file for your system from the Releases page:
-   - macOS (Apple Silicon): `Pannolato-0.1.0-alpha.33-mac-arm64.dmg`
-   - macOS (Intel, macOS 11 or newer): `Pannolato-0.1.0-alpha.33-mac-x64.dmg`
-   - Windows: `Pannolato-0.1.0-alpha.33-win-x64.exe`
+   - macOS (Apple Silicon): `Pannolato-0.1.0-alpha.34-mac-arm64.dmg`
+   - macOS (Intel, macOS 11 or newer): `Pannolato-0.1.0-alpha.34-mac-x64.dmg`
+   - Windows: `Pannolato-0.1.0-alpha.34-win-x64.exe`
 2. The app is not signed yet. Your system shows a warning. This is normal.
    - macOS: open the dmg and drag Pannolato to Applications. Open the app once; macOS blocks it.
      Then open **System Settings > Privacy & Security**, scroll down and click **Open Anyway** next to Pannolato. Confirm. Do this once.
@@ -21,21 +21,23 @@ This is an early test build. Expect bugs.
 4. Enter the access code you received from the owner (format XXXXX-XXXXX-XXXXX-XXXXX). The app asks once. Codes from alpha.5 and older do not work. After a few wrong codes the app makes you wait.
 5. The app asks once whether it may send an anonymous daily ping (app version and platform only), so we can count active riders. Change it any time in **Settings**.
 
-## What is new in alpha.32
+## What is new in alpha.34
 
-Changes since alpha.31:
+Changes since alpha.33:
 
-- Map: smooth borders, smaller landmarks and a route profile. The minimap is a navigator: the road stays flat, the rider is a dot that glides on it and a ring marks the next fork.
-- Bologna: the Porta Maggiore ring, wide crossings at the city gates and a tram to Piazza Maggiore.
-- Cesenatico porto: hump bridges follow the road bends. The porto road has grey fan setts.
-- Road lines: the centre and edge lines are solid. The centre line is dashed only at junctions.
-- Traffic: the rider turns the head to most riders and cars that pass. Riders change lanes smoothly when cars pass. New event: a car checks your bike, then overtakes.
-- Chase camera: 3.6 m behind the rider, closer on climbs and farther on fast descents.
-- Deep wood: bends and rolls, glades with a rifugio, broad crowns over the road, bark, needles, boulders, wildlife signs, a yellow centre line and lighter mist.
-- Mountains: smooth ground between switchback legs. Scree, heaps and logs sit on the slope.
-- Less pop-in: grass, pines, vineyards and autumn trees fade to far models at a longer distance.
-- Ground: a greener verge with smooth edges and more grass tufts.
-- Loading screen: the wheel has a solid tyre.
+- Painted scenery: grass, wheat, sunflowers, cypresses, trees, maritime pines, bushes, rocks and vine rows are now painted cards. Trees have a tapered trunk, curved limbs and leaf clumps, and keep their autumn colours.
+- Cyclocross: a course at Anzola with a race, a portage and results.
+- 14 new easter-egg events in the world.
+- Progress: a new screen with the story of each ride, a summary calendar, a richer level, your streak, your climbs and the easter eggs you found.
+- Climbs: a new page in the header.
+- Home: grouped header menus, an account menu, a week goal card and workout suggestions with a reason.
+- Home: three quick workout picks when none is selected, or just ride. The session card shows the workout and the road. "Free ride" is now "Open map".
+- Training plan: the next session with a button to ride it, the weekly load, and a link from Home to get a plan.
+- Recent workouts: suggestions mix workouts you rode lately with new ones.
+- Train menu: it shows the selected workout.
+- Devices: one-click pairing, a tile for each device, a connection log and a device pill in the header.
+- Devices: a clear message when the computer has no Bluetooth or it is off.
+- Mountains: far slopes no longer switch between all rock and all grass in patches.
 
 ## Devices
 
